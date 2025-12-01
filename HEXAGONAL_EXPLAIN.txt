@@ -1,0 +1,5 @@
+Hexagonal architecture (Ports & Adapters)
+- Core (domain) contains business rules and entities.
+- Ports define interfaces for use-cases (inbound) and driven adapters (outbound).
+- Adapters implement these ports to integrate with frameworks, DB, REST, messaging.
+This project follows that separation to keep the domain testable and framework-agnostic.
